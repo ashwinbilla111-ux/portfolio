@@ -88,7 +88,7 @@ export const PORTFOLIO_DATA = {
      * Place the original uploaded photograph (`Ashwin kumar.jpeg`) at:
      * `public/ashwin-portrait.jpg`
      */
-    portraitSrc: '/ashwin-portrait.jpg',
+    portraitSrc: `${import.meta.env.BASE_URL}ashwin-portrait.jpg`,
     portraitAlt: 'Original portrait photograph of Ashwin Kumar',
   },
 
